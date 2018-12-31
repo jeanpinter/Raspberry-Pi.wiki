@@ -5,3 +5,7 @@ This project explores Raspberry Pi. It contains both embedded software and devic
 ## GpioDirectAccess
 
 This is a stand-alone program which contains utility files that access GPIO registers directly. It is intended to be run on user space.  
+
+## SimpleCharDrv
+
+This file is a template for writing character device driver. It contains the framework of the essential functions needed for a character device driver. 
